@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8206: Test Suite
+import "../rru_8206.zk"
+
+fn test_run():
+    res := unwrap_or_else_8206(true, 42, 0)
+    if res != 42 + 8206: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8206!")

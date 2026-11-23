@@ -1,0 +1,10 @@
+// cl-rust-iter-fold-stage-780: Test Suite
+import "../rif_780.zk"
+
+fn test_run():
+    res := iter_fold_step_780(10, 5)
+    if res != (35 + 780) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-iter-fold-stage-780!")

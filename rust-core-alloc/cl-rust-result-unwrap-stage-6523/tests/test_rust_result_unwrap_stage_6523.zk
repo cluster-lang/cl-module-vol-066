@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-6523: Test Suite
+import "../rru_6523.zk"
+
+fn test_run():
+    res := unwrap_or_else_6523(true, 42, 0)
+    if res != 42 + 6523: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-6523!")

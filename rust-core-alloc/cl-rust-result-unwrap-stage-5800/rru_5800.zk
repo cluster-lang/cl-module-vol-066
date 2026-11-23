@@ -1,0 +1,8 @@
+// cl-rust-result-unwrap-stage-5800
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn unwrap_or_else_5800(is_ok: bool, ok_val: int, default_val: int) -> int:
+    if is_ok:
+        return ok_val + 5800
+    return default_val + 5800

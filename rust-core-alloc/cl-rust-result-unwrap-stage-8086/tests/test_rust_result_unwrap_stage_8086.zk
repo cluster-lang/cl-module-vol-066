@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8086: Test Suite
+import "../rru_8086.zk"
+
+fn test_run():
+    res := unwrap_or_else_8086(true, 42, 0)
+    if res != 42 + 8086: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8086!")

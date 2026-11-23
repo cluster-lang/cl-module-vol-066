@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8073: Test Suite
+import "../rru_8073.zk"
+
+fn test_run():
+    res := unwrap_or_else_8073(true, 42, 0)
+    if res != 42 + 8073: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8073!")

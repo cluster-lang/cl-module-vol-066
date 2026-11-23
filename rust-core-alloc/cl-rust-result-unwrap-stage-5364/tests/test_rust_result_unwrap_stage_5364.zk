@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-5364: Test Suite
+import "../rru_5364.zk"
+
+fn test_run():
+    res := unwrap_or_else_5364(true, 42, 0)
+    if res != 42 + 5364: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-5364!")

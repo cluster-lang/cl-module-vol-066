@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8680: Test Suite
+import "../rru_8680.zk"
+
+fn test_run():
+    res := unwrap_or_else_8680(true, 42, 0)
+    if res != 42 + 8680: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8680!")

@@ -1,0 +1,10 @@
+// cl-rust-iter-fold-stage-416: Test Suite
+import "../rif_416.zk"
+
+fn test_run():
+    res := iter_fold_step_416(10, 5)
+    if res != (35 + 416) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-iter-fold-stage-416!")

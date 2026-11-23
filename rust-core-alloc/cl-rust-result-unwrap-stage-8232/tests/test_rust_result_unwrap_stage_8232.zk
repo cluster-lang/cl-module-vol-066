@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8232: Test Suite
+import "../rru_8232.zk"
+
+fn test_run():
+    res := unwrap_or_else_8232(true, 42, 0)
+    if res != 42 + 8232: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8232!")

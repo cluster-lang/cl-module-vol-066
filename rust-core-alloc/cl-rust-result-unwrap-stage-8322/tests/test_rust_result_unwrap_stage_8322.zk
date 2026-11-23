@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8322: Test Suite
+import "../rru_8322.zk"
+
+fn test_run():
+    res := unwrap_or_else_8322(true, 42, 0)
+    if res != 42 + 8322: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8322!")

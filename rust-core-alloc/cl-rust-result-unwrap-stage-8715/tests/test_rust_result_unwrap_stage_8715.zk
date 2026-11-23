@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8715: Test Suite
+import "../rru_8715.zk"
+
+fn test_run():
+    res := unwrap_or_else_8715(true, 42, 0)
+    if res != 42 + 8715: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8715!")

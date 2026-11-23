@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8014 Package Manifest
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+name := "cl-rust-result-unwrap-stage-8014"
+version := "0.1.0"
+description := "Result::map_err and and_then Monadic Pipeline Stage 8014 (core::result)"
+main := "rru_8014.zk"
+license := "CCFL-2.0"
+author := "zk-mohammad <ZaidKhan-alamgir@proton.me>"

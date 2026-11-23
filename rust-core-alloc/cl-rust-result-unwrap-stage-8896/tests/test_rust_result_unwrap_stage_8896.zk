@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8896: Test Suite
+import "../rru_8896.zk"
+
+fn test_run():
+    res := unwrap_or_else_8896(true, 42, 0)
+    if res != 42 + 8896: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8896!")

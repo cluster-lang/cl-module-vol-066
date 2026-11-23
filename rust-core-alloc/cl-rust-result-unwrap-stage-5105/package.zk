@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-5105 Package Manifest
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+name := "cl-rust-result-unwrap-stage-5105"
+version := "0.1.0"
+description := "Result::map_err and and_then Monadic Pipeline Stage 5105 (core::result)"
+main := "rru_5105.zk"
+license := "CCFL-2.0"
+author := "zk-mohammad <ZaidKhan-alamgir@proton.me>"

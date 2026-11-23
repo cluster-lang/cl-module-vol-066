@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8235: Test Suite
+import "../rru_8235.zk"
+
+fn test_run():
+    res := unwrap_or_else_8235(true, 42, 0)
+    if res != 42 + 8235: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8235!")

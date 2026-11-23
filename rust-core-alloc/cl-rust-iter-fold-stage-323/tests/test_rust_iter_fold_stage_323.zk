@@ -1,0 +1,10 @@
+// cl-rust-iter-fold-stage-323: Test Suite
+import "../rif_323.zk"
+
+fn test_run():
+    res := iter_fold_step_323(10, 5)
+    if res != (35 + 323) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-iter-fold-stage-323!")

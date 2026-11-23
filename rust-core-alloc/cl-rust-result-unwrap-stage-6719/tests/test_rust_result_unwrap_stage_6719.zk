@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-6719: Test Suite
+import "../rru_6719.zk"
+
+fn test_run():
+    res := unwrap_or_else_6719(true, 42, 0)
+    if res != 42 + 6719: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-6719!")

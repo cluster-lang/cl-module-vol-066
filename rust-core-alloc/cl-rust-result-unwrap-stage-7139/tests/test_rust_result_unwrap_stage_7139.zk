@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-7139: Test Suite
+import "../rru_7139.zk"
+
+fn test_run():
+    res := unwrap_or_else_7139(true, 42, 0)
+    if res != 42 + 7139: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-7139!")

@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8625: Test Suite
+import "../rru_8625.zk"
+
+fn test_run():
+    res := unwrap_or_else_8625(true, 42, 0)
+    if res != 42 + 8625: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8625!")

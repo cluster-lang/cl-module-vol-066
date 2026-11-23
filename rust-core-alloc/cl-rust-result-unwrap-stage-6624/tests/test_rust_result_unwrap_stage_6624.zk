@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-6624: Test Suite
+import "../rru_6624.zk"
+
+fn test_run():
+    res := unwrap_or_else_6624(true, 42, 0)
+    if res != 42 + 6624: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-6624!")

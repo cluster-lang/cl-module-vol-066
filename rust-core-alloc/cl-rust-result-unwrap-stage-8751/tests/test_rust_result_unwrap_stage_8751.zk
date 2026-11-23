@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8751: Test Suite
+import "../rru_8751.zk"
+
+fn test_run():
+    res := unwrap_or_else_8751(true, 42, 0)
+    if res != 42 + 8751: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8751!")

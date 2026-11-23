@@ -1,0 +1,10 @@
+// cl-rust-iter-fold-stage-829: Test Suite
+import "../rif_829.zk"
+
+fn test_run():
+    res := iter_fold_step_829(10, 5)
+    if res != (35 + 829) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-iter-fold-stage-829!")

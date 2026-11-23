@@ -1,0 +1,10 @@
+// cl-rust-iter-fold-stage-62: Test Suite
+import "../rif_62.zk"
+
+fn test_run():
+    res := iter_fold_step_62(10, 5)
+    if res != (35 + 62) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-iter-fold-stage-62!")

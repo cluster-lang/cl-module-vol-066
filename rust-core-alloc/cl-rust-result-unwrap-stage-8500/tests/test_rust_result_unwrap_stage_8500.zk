@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-8500: Test Suite
+import "../rru_8500.zk"
+
+fn test_run():
+    res := unwrap_or_else_8500(true, 42, 0)
+    if res != 42 + 8500: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-8500!")

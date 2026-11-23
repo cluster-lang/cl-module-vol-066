@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-5328: Test Suite
+import "../rru_5328.zk"
+
+fn test_run():
+    res := unwrap_or_else_5328(true, 42, 0)
+    if res != 42 + 5328: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-5328!")

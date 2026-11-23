@@ -1,0 +1,10 @@
+// cl-rust-result-unwrap-stage-7803: Test Suite
+import "../rru_7803.zk"
+
+fn test_run():
+    res := unwrap_or_else_7803(true, 42, 0)
+    if res != 42 + 7803: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-result-unwrap-stage-7803!")
